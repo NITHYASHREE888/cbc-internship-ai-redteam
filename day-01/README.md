@@ -7,7 +7,8 @@ What it printed: The bot displayed a response to my input based on its programme
 What I learned: I learned what red teaming means, why AI systems need safety testing,
 and why I should only test systems I own or have permission to test.
 
-output_day1.png
+<img width="1425" height="262" alt="image" src="https://github.com/user-attachments/assets/1dda1bf7-8484-472f-9c79-2707b7230b08" />
+
 
 > How: open Day 1 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day1.png (that exact name) so the picture line shows it.
 
