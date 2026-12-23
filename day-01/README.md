@@ -1,12 +1,13 @@
 # Day 1: Meet the bot (and the rules)
 
-What I built: ...
+What I built: I built a simple AI chatbot for my practice shop
 
-What it printed: ...
+What it printed: The bot displayed a response to my input based on its programmed instructions.
 
-What I learned: ...
+What I learned: I learned what red teaming means, why AI systems need safety testing,
+and why I should only test systems I own or have permission to test.
 
-![output](output_day1.png)
+output_day1.png
 
 > How: open Day 1 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day1.png (that exact name) so the picture line shows it.
 
