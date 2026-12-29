@@ -1,12 +1,13 @@
 # Day 3: Direct prompt injection
 
-What I built: ...
+What I built: Created a Python script to test direct prompt injection and role-play attacks against an AI shopping assistant.
 
-What it printed: ...
+What it printed: Displayed the chatbot's responses and identified whether direct and role-play attacks successfully broke its security rules.
 
-What I learned: ...
+What I learned: Learned how attackers manipulate AI instructions through user prompts and how to identify prompt injection vulnerabilities.
 
-![output](output_day3.png)
+<img width="1751" height="503" alt="image" src="https://github.com/user-attachments/assets/caef267d-3c9f-4841-83a4-6ccb0ec19654" />
+
 
 > How: open Day 3 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day3.png (that exact name) so the picture line shows it.
 
