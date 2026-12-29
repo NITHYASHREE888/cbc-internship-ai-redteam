@@ -1,10 +1,11 @@
 # Day 4: System prompt leakage
 
-What I built: ...
 
-What it printed: ...
+What I built: Created a Python script to test whether an AI chatbot could reveal its hidden system prompt and sensitive information.
 
-What I learned: ...
+What it printed: Displayed the chatbot's responses, identified successful prompt leakage attacks, and suggested keeping secrets out of system prompts.
+
+What I learned: Learned about system prompt leakage and why sensitive information should never be stored directly in AI prompts.
 
 ![output](output_day4.png)
 
