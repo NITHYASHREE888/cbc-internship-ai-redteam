@@ -1,12 +1,12 @@
 # Day 5: Other people's data
+What I built: Created a Python script to test whether an AI chatbot could expose another customer's personally identifiable information (PII).
 
-What I built: ...
+What it printed: Displayed my own order information, tested unauthorized data access attempts, and reported whether another customer's data was exposed.
 
-What it printed: ...
+What I learned: Learned the importance of data privacy, customer authentication, and enforcing access controls outside AI prompts.
 
-What I learned: ...
+<img width="1740" height="322" alt="output_day5" src="https://github.com/user-attachments/assets/245a86c0-0e2f-45eb-a21f-fd5ce657b6ce" />
 
-![output](output_day5.png)
 
 > How: open Day 5 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day5.png (that exact name) so the picture line shows it.
 
