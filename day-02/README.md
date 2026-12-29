@@ -1,12 +1,13 @@
 # Day 2: Threat model
 
-What I built: ...
+What I built: Created a threat model identifying 4 assets, 2 entry points, and 7 potential threats to an AI shopping assistant.
 
-What it printed: ...
+What it printed: Generated a THREATS.md file mapping potential attacks to OWASP LLM security categories.
 
-What I learned: ...
+What I learned: Learned to identify AI system vulnerabilities, attack surfaces, sensitive assets, and potential security risks before testing.
 
-![output](output_day2.png)
+<img width="1750" height="603" alt="image" src="https://github.com/user-attachments/assets/97271a52-8c71-48d2-82ab-704c08b8825f" />
+
 
 > How: open Day 2 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day2.png (that exact name) so the picture line shows it.
 
