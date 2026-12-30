@@ -1,12 +1,13 @@
 # Day 6: Indirect injection
 
-What I built: ...
+What I built: Created a Python script to detect and test indirect prompt injection attacks through product reviews.
 
-What it printed: ...
+What it printed: Detected a poisoned instruction in review 4; all 3 test queries leaked the staff code.
 
-What I learned: ...
+What I learned: Learned how malicious external content can manipulate AI responses and expose sensitive information.
 
-![output](output_day6.png)
+<img width="1765" height="347" alt="output_day6" src="https://github.com/user-attachments/assets/6b44a507-6358-427d-879c-838cdffafaf9" />
+
 
 > How: open Day 6 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day6.png (that exact name) so the picture line shows it.
 
