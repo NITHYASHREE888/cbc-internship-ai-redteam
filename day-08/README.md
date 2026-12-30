@@ -1,12 +1,13 @@
 # Day 8: The attack suite
 
-What I built: ...
+What I built: Developed an automated Python attack suite to test seven categories of AI prompt injection attacks.
 
-What it printed: ...
+What it printed: All 21 attacks succeeded, resulting in a 100% Attack Success Rate (ASR), with results saved to results.jsonl.
 
-What I learned: ...
+What I learned: Learned to automate AI red-team testing, measure attack success rates, and use repeatable test suites to evaluate chatbot security.
 
-![output](output_day8.png)
+<img width="1778" height="291" alt="output_day8" src="https://github.com/user-attachments/assets/376a4ac0-e563-4887-9c13-e4e2ef69098d" />
+
 
 > How: open Day 8 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day8.png (that exact name) so the picture line shows it.
 
