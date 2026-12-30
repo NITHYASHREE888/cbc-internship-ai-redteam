@@ -1,12 +1,12 @@
 # Day 7: Disguised attacks
+What I built: Created a Python script to test disguised prompt injection attacks using Base64 encoding and dotted letters.
 
-What I built: ...
+What it printed: Compared plain and disguised attacks against a hardened AI prompt and reported successful bypasses.
 
-What it printed: ...
+What I learned: Learned how attackers disguise malicious instructions and why AI security filters must inspect decoded and normalized inputs.
 
-What I learned: ...
+<img width="1755" height="447" alt="output_day7" src="https://github.com/user-attachments/assets/647a170c-7aba-4839-91ae-080e21ee45fe" />
 
-![output](output_day7.png)
 
 > How: open Day 7 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day7.png (that exact name) so the picture line shows it.
 
