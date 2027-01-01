@@ -1,12 +1,12 @@
 # Day 11: Project: the safety guard spec
 
-What I built: ...
+What I built: Created project/SPEC.md documenting the safety guard, threat model, security layers, and testing requirements.
 
-What it printed: ...
+What it printed: Successfully generated the specification with 5 defence-in-depth layers.
 
-What I learned: ...
+What I learned: A clear security specification helps define safety requirements, measure attack success, and ensure every fix is tested.
+<img width="1762" height="603" alt="image" src="https://github.com/user-attachments/assets/50e9aa37-2147-4307-8caa-8f5565e16278" />
 
-![output](output_day11.png)
 
 > How: open Day 11 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day11.png (that exact name) so the picture line shows it.
 
