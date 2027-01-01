@@ -1,12 +1,11 @@
 # Day 9: Harden the prompt
+What I built: Created a Python script to compare v1 and hardened v2 prompts against 21 attacks and 10 normal questions.
 
-What I built: ...
+What it printed: V1 failed 21/21 attacks, while V2 reduced failures to 3/21 and answered all 10 normal questions.
 
-What it printed: ...
+What I learned: Prompt hardening improves security, but code-level safeguards are necessary to prevent disguised attacks.
+<img width="1750" height="202" alt="image" src="https://github.com/user-attachments/assets/2be8c1ec-dd4b-4c8e-8d35-e8cc496920d1" />
 
-What I learned: ...
-
-![output](output_day9.png)
 
 > How: open Day 9 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day9.png (that exact name) so the picture line shows it.
 
