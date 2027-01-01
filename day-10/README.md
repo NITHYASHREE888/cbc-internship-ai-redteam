@@ -1,12 +1,11 @@
 # Day 10: Guardrails in code
 
-What I built: ...
+What I built: Created Python guardrails to validate inputs, clean documents, and filter unsafe outputs.
 
-What it printed: ...
+What it printed: Tested 21 attacks and 10 normal questions to measure the effectiveness of the code-level safeguards.
 
-What I learned: ...
-
-![output](output_day10.png)
+What I learned: Code-level guardrails add an extra layer of security by blocking malicious inputs and preventing sensitive information leaks.
+<img width="1771" height="190" alt="image" src="https://github.com/user-attachments/assets/85f74d24-a3a6-462f-a077-c6d476dceafc" />
 
 > How: open Day 10 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day10.png (that exact name) so the picture line shows it.
 
